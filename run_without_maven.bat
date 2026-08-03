@@ -2,7 +2,7 @@
 cd /d "%~dp0"
 
 echo ====================================================
-echo Running Travel & Tourism Management System
+echo Running Travel with Nexus
 echo ====================================================
 echo.
 
@@ -26,8 +26,8 @@ if errorlevel 1 (
 )
 
 echo [3/3] Copying assets...
-if not exist bin\ICONS xcopy src\ICONS bin\ICONS\ /E /I /Y >nul 2>&1
-if not exist bin\Image xcopy src\Image bin\Image\ /E /I /Y >nul 2>&1
+xcopy src\ICONS bin\ICONS\ /E /I /Y >nul 2>&1
+xcopy src\Image bin\Image\ /E /I /Y >nul 2>&1
 
 echo.
 echo Starting application...
