@@ -28,6 +28,7 @@ public class AddCustomer extends JFrame implements ActionListener {
     AddCustomer(String username) {
 
         setTitle("Add Customer Details . . .");
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setLayout(null);// by default border Layout
         getContentPane().setBackground(Color.black);
         setBounds(570, 220, 720, 560);

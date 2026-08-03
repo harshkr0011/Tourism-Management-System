@@ -17,13 +17,15 @@ public class ViewBookedHotel extends JFrame implements ActionListener {
     JButton b1;
 
     ViewBookedHotel(String username) {
-        setBounds(460, 200, 960, 600);
+        setTitle("View Booked Hotel Details");
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+        setBounds(280, 85, 760, 520);
         setLayout(null);
         getContentPane().setBackground(Color.WHITE);
 
-        ImageIcon i3 = ImageLoader.loadAndScaleImage("image.png", 480, 540);
+        ImageIcon i3 = ImageLoader.loadAndScaleImage("image.png", 350, 460);
         JLabel il = new JLabel(i3);
-        il.setBounds(450, 10, 480, 540);
+        il.setBounds(390, 10, 350, 460);
         add(il);
 
         JLabel l1 = new JLabel("VIEW BOOKED HOTEL DETAILS");

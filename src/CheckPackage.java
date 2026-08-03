@@ -24,7 +24,9 @@ public class CheckPackage extends JFrame {
                 " Stay in Five Star Hotel", "BBQ Dinner", " BOOK NOW", " WINTER SPECIAL", " Rs 12000/-",
                 "package3.jpg" };
 
-        setBounds(500, 200, 800, 600);
+        setTitle("Check Packages");
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+        setBounds(280, 85, 760, 520);
 
         JTabbedPane pane = new JTabbedPane();
         JPanel p1 = createpackage(package1);

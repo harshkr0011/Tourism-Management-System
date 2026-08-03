@@ -34,7 +34,9 @@ public class Destinations extends JFrame implements Runnable {
     }
 
     Destinations() {
-        setBounds(500, 200, 900, 550);
+        setTitle("Destinations");
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+        setBounds(280, 85, 760, 520);
 
         // Initialize labels
         l1 = new JLabel();
@@ -52,9 +54,9 @@ public class Destinations extends JFrame implements Runnable {
 
         // Load destination images
         for (int i = 0; i <= 9; i++) {
-            ImageIcon image = ImageLoader.loadAndScaleImage("dest" + (i + 1) + ".jpg", 900, 550);
+            ImageIcon image = ImageLoader.loadAndScaleImage("dest" + (i + 1) + ".jpg", 760, 520);
             this.label[i] = new JLabel(image);
-            this.label[i].setBounds(0, 0, 900, 550);
+            this.label[i].setBounds(0, 0, 760, 520);
             this.label[i].setVisible(false);
             add(this.label[i]);
         }

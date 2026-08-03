@@ -21,13 +21,15 @@ public class BookPackage extends JFrame implements ActionListener {
 
     BookPackage(String user) {
         String username = user;
-        setBounds(500, 200, 840, 450);
+        setTitle("Book Package");
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+        setBounds(280, 85, 760, 450);
         setLayout(null);
         getContentPane().setBackground(Color.black);
 
-        ImageIcon i3 = ImageLoader.loadAndScaleImage("bookpackage.jpg", 500, 400);
+        ImageIcon i3 = ImageLoader.loadAndScaleImage("bookpackage.jpg", 380, 360);
         JLabel l16 = new JLabel(i3);
-        l16.setBounds(400, 20, 400, 320);
+        l16.setBounds(360, 20, 380, 360);
         add(l16);
 
         JLabel l1 = new JLabel("BOOK PACKAGE");

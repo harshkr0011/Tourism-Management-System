@@ -22,7 +22,8 @@ public class Signup extends JFrame implements ActionListener {
     Signup() {
 
         setLayout(null);
-        setBounds(370, 250, 800, 400);
+        setSize(800, 420);
+        setLocationRelativeTo(null);
         getContentPane().setBackground(Color.white);
         setTitle("Signup Form . . .");
 

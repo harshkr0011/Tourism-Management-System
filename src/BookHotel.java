@@ -25,14 +25,15 @@ public class BookHotel extends JFrame implements ActionListener {
     JButton b1, b2, b3;
 
     BookHotel(String username) {
-
-        setBounds(500, 220, 830, 600);
+        setTitle("Book Hotel");
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+        setBounds(280, 85, 760, 520);
         setLayout(null);// by default border Layout
         getContentPane().setBackground(Color.black);
 
-        ImageIcon i3 = ImageLoader.loadAndScaleImage("book.jpg", 340, 480);
+        ImageIcon i3 = ImageLoader.loadAndScaleImage("book.jpg", 340, 420);
         JLabel l0 = new JLabel(i3);
-        l0.setBounds(440, 40, 340, 480);
+        l0.setBounds(390, 40, 350, 420);
         add(l0);
 
         JLabel l1 = new JLabel("BOOK HOTEL");

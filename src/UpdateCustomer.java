@@ -18,7 +18,8 @@ public class UpdateCustomer extends JFrame implements ActionListener {
     JButton b1, b2;
 
     UpdateCustomer(String username) {
-
+        setTitle("Update Customer Details");
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setLayout(null);// by default border Layoutudr
         getContentPane().setBackground(Color.white);
         setBounds(570, 220, 720, 550);

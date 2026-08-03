@@ -19,8 +19,9 @@ class Forgotpassword extends JFrame implements ActionListener {
 
     Forgotpassword() {
         setLayout(null);
-        setTitle("Forgot_Password Form . . .");
-        setBounds(370, 230, 820, 400);
+        setTitle("Forgot Password Form . . .");
+        setSize(820, 400);
+        setLocationRelativeTo(null);
         getContentPane().setBackground(Color.darkGray);
 
         JPanel p1 = new JPanel();

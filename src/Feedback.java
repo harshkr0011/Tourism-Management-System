@@ -36,7 +36,7 @@ public class Feedback extends JFrame implements ChangeListener, ActionListener {
         // frame = new JFrame("Slider Demo");
         // panel = new JPanel();
 
-        tag = new JLabel("Tourism Management System - `TWS` ");
+        tag = new JLabel("Travel with Nexus");
         tag.setBounds(75, 30, 440, 40);
         tag.setForeground(Color.BLACK);
         // tag.setBorder(BorderFactory.createLineBorder(Color.BLACK));

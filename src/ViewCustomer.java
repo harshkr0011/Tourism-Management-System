@@ -22,7 +22,8 @@ public class ViewCustomer extends JFrame implements ActionListener, Runnable {
     JLabel l12, l13, l14, l15, l16, l17, l18, l19, l110;
 
     ViewCustomer(String username) {
-
+        setTitle("View Customer Details");
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setLayout(null);
         setBounds(570, 220, 720, 560);
         // getContentPane().setBackground(Color.black);

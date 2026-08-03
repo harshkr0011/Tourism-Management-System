@@ -25,7 +25,8 @@ public class Login extends JFrame implements ActionListener {
         setTitle("Login Form . . .");
         setLayout(null);// z by default border Layout
         getContentPane().setBackground(Color.white);
-        setBounds(410, 270, 700, 350);
+        setSize(700, 350);
+        setLocationRelativeTo(null);
 
         JPanel p1 = new JPanel();
         p1.setBounds(0, 0, 350, 315);

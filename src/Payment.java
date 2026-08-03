@@ -15,13 +15,14 @@ public class Payment extends JFrame implements ActionListener {
     Payment() {
 
         setTitle("Payment");
-        setBounds(500, 200, 800, 500);
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+        setBounds(280, 85, 760, 480);
         setLayout(null);
         getContentPane().setBackground(Color.WHITE);
 
-        ImageIcon i3 = ImageLoader.loadAndScaleImage("paytm.jpg", 800, 500);
+        ImageIcon i3 = ImageLoader.loadAndScaleImage("paytm.jpg", 760, 480);
         JLabel l1 = new JLabel(i3);
-        l1.setBounds(0, 0, 800, 500);
+        l1.setBounds(0, 0, 760, 480);
         add(l1);
 
         // b1 =new JButton("Pay");

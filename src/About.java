@@ -20,15 +20,16 @@ public class About extends JFrame implements ActionListener {
     // }
 
     About() {
-        setTitle("About_Project");
+        setTitle("About Travel with Nexus");
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setBounds(540, 200, 600, 550);
         setLayout(null);
         getContentPane().setBackground(Color.white);
 
-        JLabel l1 = new JLabel("Toursim Management system - `TWS` ");
+        JLabel l1 = new JLabel("Travel with Nexus");
         l1.setBounds(60, 10, 400, 60);
         l1.setForeground(Color.RED);
-        l1.setFont(new Font("Tahoma", Font.PLAIN, 20));
+        l1.setFont(new Font("Tahoma", Font.BOLD, 22));
 
         ImageIcon i3 = ImageLoader.loadAndScaleImage("Logo.png", 250, 100);
         JLabel l10 = new JLabel(i3);
@@ -36,8 +37,8 @@ public class About extends JFrame implements ActionListener {
         add(l10);
 
         add(l1);
-        s = "                                                        -About Projects-          \n  "
-                + "\nThe objective of the Travel and Tourism Management System"
+        s = "                                                        - About Project -          \n  "
+                + "\nThe objective of the Travel with Nexus "
                 + "project is to develop a system that automates the processes "
                 + "and activities of a travel and the purpose is to design a "
                 + "system using which one can perform all operations related to "

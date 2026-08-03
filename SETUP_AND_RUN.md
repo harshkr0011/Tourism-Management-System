@@ -1,4 +1,4 @@
-# Travel and Tourism Management System
+# Travel with Nexus
 
 A Java Swing-based application for managing travel packages, hotel bookings, and customer information.
 

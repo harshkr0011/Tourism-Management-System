@@ -16,13 +16,15 @@ public class ViewPackage extends JFrame implements ActionListener {
     JButton b1;
 
     ViewPackage(String username) {
-        setBounds(500, 200, 850, 460);
+        setTitle("View Package Details");
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+        setBounds(280, 85, 760, 460);
         setLayout(null);
         getContentPane().setBackground(Color.WHITE);
 
-        ImageIcon i3 = ImageLoader.loadAndScaleImage("bookedDetails.jpg", 450, 320);
+        ImageIcon i3 = ImageLoader.loadAndScaleImage("bookedDetails.jpg", 370, 320);
         JLabel il = new JLabel(i3);
-        il.setBounds(360, 40, 450, 320);
+        il.setBounds(360, 40, 370, 320);
         add(il);
 
         JLabel l1 = new JLabel("VIEW PACKAGE DETAILS");

@@ -18,7 +18,8 @@ public class DeleteCustomer extends JFrame implements ActionListener {
 
     DeleteCustomer(String user) {
         this.username = user;
-
+        setTitle("Delete Customer Details");
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setBounds(570, 220, 750, 570);
         setLayout(null);
         getContentPane().setBackground(Color.black);

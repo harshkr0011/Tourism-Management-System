@@ -9,8 +9,8 @@
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
-    <name>Travel and Tourism Management System</name>
-    <description>Travel Management System with Maven build configuration</description>
+    <name>Travel with Nexus</name>
+    <description>Travel with Nexus Management System</description>
 
     <properties>
         <maven.compiler.source>1.8</maven.compiler.source>

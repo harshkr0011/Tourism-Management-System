@@ -50,7 +50,9 @@ public class CheckHotals extends JFrame implements Runnable {
     }
 
     CheckHotals() {
-        setBounds(500, 220, 900, 550);
+        setTitle("Check Hotels");
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+        setBounds(280, 85, 760, 520);
         ImageIcon i1 = null, i2 = null, i3 = null, i4 = null, i5 = null, i6 = null, i7 = null, i8 = null, i9 = null,
                 i10 = null;
         ImageIcon[] image = new ImageIcon[] { i1, i2, i3, i4, i5, i6, i7, i8, i9, i10 };
@@ -64,16 +66,16 @@ public class CheckHotals extends JFrame implements Runnable {
         ImageIcon[] iimage = new ImageIcon[] { i11, i12, i13, i14, i15, i16, i17, i18, i19, i20 };
 
         cap = new JLabel();
-        cap.setBounds(50, 450, 1000, 70);
+        cap.setBounds(30, 420, 700, 50);
         cap.setForeground(Color.white);
-        cap.setFont(new Font("Tahoma", Font.PLAIN, 25));
+        cap.setFont(new Font("Tahoma", Font.PLAIN, 22));
         add(cap);
 
         for (int i = 0; i <= 9; i++) {
 
-            iimage[i] = ImageLoader.loadAndScaleImage("hotel" + (i + 1) + ".jpg", 900, 550);
+            iimage[i] = ImageLoader.loadAndScaleImage("hotel" + (i + 1) + ".jpg", 760, 520);
             this.label[i] = new JLabel(iimage[i]);
-            this.label[i].setBounds(0, 0, 900, 550);
+            this.label[i].setBounds(0, 0, 760, 520);
             add(this.label[i]);
 
         }
